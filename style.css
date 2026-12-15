@@ -1,0 +1,284 @@
+
+/* BODY */
+
+html {
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: rgba(0, 0, 0, 0.7) url('img/background img.jpg');
+    background-size: cover;
+    background-blend-mode: darken;
+    background-attachment: fixed;
+    overflow-x: hidden;
+}
+
+
+/* LOGIN FORM */
+
+.login-container {
+    width: 100%;
+    height: 100vh;
+    border-spacing: 0;
+}
+
+.login-container > tbody > tr > td {
+    text-align: left;
+    vertical-align: middle;
+}
+
+.login-table {
+    width: 380px;
+    margin: auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    border-spacing: 10px;
+    box-shadow: 0px 0px 15px black;
+}
+
+.login-table h2 {
+    color: #5f87a0;
+    font-size: 30px;
+    text-align: center;
+}
+
+.login-table p {
+    color: gray;
+    text-align: center;
+}
+
+.login-table label {
+    color: #333;
+    font-size: 16px;
+}
+
+.login-table input[type="text"],
+.login-table input[type="password"] {
+    width: 95%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.options label {
+    display: flex;
+    align-items: center;
+}
+
+.options a {
+    text-decoration: none;
+    color: #5f87a0;
+    font-size: 14px;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #5f87a0;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    background-color: #45677e;
+}
+
+.signup a {
+    color: #5f87a0;
+    text-decoration: none;
+}
+
+
+/* WEBSITE HIDDEN INITIALLY */
+
+#website {
+    display: none;
+}
+
+
+/* NAVBAR */
+
+.main-table {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    z-index: 9999;
+    background-color: #5f87a0;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.navbar {
+    width: 100%;
+}
+
+.main-table a {
+    text-decoration: none;
+    padding: 10px 15px;
+    display: inline-block;
+    color: white;
+    font-size: 18px;
+}
+
+.main-table a:hover {
+    background-color: #ddd;
+    color: black;
+}
+
+.logo-text-container {
+    display: flex;
+    align-items: center;
+}
+
+.img {
+    width: 60px;
+    height: 60px;
+    margin-right: 10px;
+}
+
+.text {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: aliceblue;
+    font-size: 25px;
+}
+
+
+/* HOME */
+
+#home {
+    scroll-margin-top: 100px;
+}
+
+.section {
+    width: 90%;
+    border: 0;
+    margin: auto;
+    padding: 15px;
+}
+
+h1 {
+    margin-top: 20%;
+    color: aliceblue;
+}
+
+h2 {
+    color: aliceblue;
+}
+
+h5 {
+    color: aliceblue;
+}
+
+.home-img {
+    height: 150px;
+    width: 100%;
+    margin-top: 100px;
+}
+
+
+/* SERVICES */
+
+#service {
+    scroll-margin-top: 100px;
+}
+
+.services {
+    width: 100%;
+    text-align: center;
+}
+
+.services h1 {
+    margin-top: 0;
+}
+
+.img1 {
+    filter: invert(100%) brightness(200%);
+    width: 60px;
+    height: 60px;
+    margin: auto;
+}
+
+
+/* SKILLS */
+
+#skill {
+    background-color: #5f87a0;
+    scroll-margin-top: 100px;
+}
+
+.skills-table {
+    border: 0;
+}
+
+.skills-table td {
+    text-align: center;
+    color: white;
+}
+
+.size td {
+    text-align: center;
+    color: #ddd;
+}
+
+progress {
+    width: 80%;
+    height: 20px;
+}
+
+
+/* TEAM */
+
+#team {
+    scroll-margin-top: 100px;
+}
+
+#team table {
+    text-align: center;
+}
+
+
+/* CONTACT US */
+
+#contact-us {
+    background-color: #5f87a0;
+    text-align: center;
+    scroll-margin-top: 100px;
+}
+
+.contact-table {
+    width: 30%;
+    margin: auto;
+}
+
+.contact-table td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+
+/* FOOTER */
+
+body > table {
+    text-align: center;
+}
+
+
+/* END */
